@@ -1,0 +1,5 @@
+
+{
+  "name": "Smart Recruit AI",
+  "description": "An AI-powered recruitment platform that parses resumes, matches them to job descriptions, and provides a RAG-powered chatbot for recruiters to analyze candidates in depth."
+}
